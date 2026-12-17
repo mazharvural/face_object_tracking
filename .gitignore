@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Registered faces and objects (personal data, stays on the Pi / PC)
+faces/*.npy
+objects/*.npz
+
+# .pt files are not used at runtime (only the ncnn models are)
+*.pt
+.venv/

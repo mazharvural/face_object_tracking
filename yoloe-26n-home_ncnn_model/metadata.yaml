@@ -1,0 +1,115 @@
+description: 'Ultralytics YOLOe-26n-seg model trained on {''train'': {''grounding_data'':
+  [{''img_path'': ''../datasets/flickr/full_images/'', ''json_file'': ''../datasets/flickr/annotations/final_flickr_separateGT_train_segm.json''},
+  {''img_path'': ''../datasets/mixed_grounding/gqa/images'', ''json_file'': ''../datasets/mixed_grounding/annotations/final_mixed_train_no_coco_segm.json''},
+  {''img_path'': ''../datasets/Objects365v1/images/train'', ''json_file'': ''../datasets/Objects365v1/annotations/objects365_train_segm.json''}]},
+  ''val'': {''yolo_data'': [''/home/louis/ultra_louis_work/datasets/lvis.yaml'']}}'
+author: Ultralytics
+date: '2026-11-24T16:45:24.981062+03:00'
+version: 8.4.159
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: segment
+head: YOLOESegment26
+batch: 1
+imgsz:
+- 160
+- 160
+names:
+  0: thing
+  1: tool
+  2: gadget
+  3: container
+  4: toy
+  5: box
+  6: package
+  7: accessory
+  8: ornament
+  9: figurine
+  10: sculpture
+  11: puzzle
+  12: phone
+  13: smartphone
+  14: tablet
+  15: tablet computer
+  16: laptop
+  17: keyboard
+  18: mouse
+  19: remote
+  20: camera
+  21: earphone
+  22: charger
+  23: cable
+  24: plug
+  25: battery
+  26: calculator
+  27: game controller
+  28: joystick
+  29: clock
+  30: watch
+  31: lamp
+  32: pen
+  33: pencil
+  34: book
+  35: notebook
+  36: paper
+  37: envelope
+  38: card
+  39: stationery
+  40: tape
+  41: stapler
+  42: scissors
+  43: cup
+  44: mug
+  45: bottle
+  46: bottle cap
+  47: lid
+  48: can
+  49: jar
+  50: bowl
+  51: plate
+  52: spoon
+  53: fork
+  54: knife
+  55: utensil
+  56: kitchen utensil
+  57: tableware
+  58: key
+  59: glasses
+  60: sunglasses
+  61: bag
+  62: backpack
+  63: handbag
+  64: shoe
+  65: hat
+  66: cap
+  67: umbrella
+  68: ring
+  69: bracelet
+  70: necklace
+  71: tie
+  72: coin
+  73: toothbrush
+  74: comb
+  75: lipstick
+  76: perfume
+  77: personal care
+  78: medicine
+  79: tissue
+  80: screwdriver
+  81: hammer
+  82: wrench
+  83: ball
+  84: doll
+  85: candle
+  86: vase
+  87: plant
+  88: flower
+  89: person
+  90: car
+  91: bus
+args:
+  batch: 1
+  quantize: null
+channels: 3
+end2end: false
